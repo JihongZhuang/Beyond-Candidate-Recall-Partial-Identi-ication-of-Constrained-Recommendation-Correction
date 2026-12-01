@@ -1,0 +1,80 @@
+{
+  "verification_date": "2026-12-01",
+  "tested_from_extracted_archive": true,
+  "solver_checks": {
+    "invalid_reports_rejected": 23,
+    "valid_report_boundary_cases": 5,
+    "threshold_cases": 62352,
+    "attaining_threshold_witnesses": 124704,
+    "single_target_flow_cases": 15888,
+    "grouped_certificates": 4230,
+    "figure2_hits": 6,
+    "disagreements": 0
+  },
+  "independent_theorem_checks": {
+    "signed_hit_accounting_matchings": 1920,
+    "fixed_graph_flow_and_cut_comparisons": 6480,
+    "uniform_inventory_cases": 2880,
+    "partly_disclosed_and_latent_reports": 640,
+    "valid_attaining_witnesses": 1280,
+    "joint_breakpoint_comparisons": 343,
+    "dominance_cases": 3125,
+    "disagreements": 0
+  },
+  "endpoint_check": {
+    "synthetic": {
+      "report_cases": 1600,
+      "seed": 20261127,
+      "fixed_graph_completions": 8066,
+      "fixed_endpoint_certificates": 6400,
+      "exclusive_endpoint_witnesses": 3200,
+      "two_group_breakpoint_checks": 458,
+      "boundary_checks": 15,
+      "elapsed_s": 11.007910900050774
+    },
+    "archived_Z2": {
+      "query_contracts": 55615,
+      "endpoint_pairs": 278075,
+      "disagreements": 0,
+      "elapsed_s": 52.11976709996816
+    }
+  },
+  "empirical_replay": {
+    "grocery_support": {
+      "households": 2129,
+      "budget_averaged_b100_pp": -12.698249122406928,
+      "budget_averaged_full_pp": 16.05734795587796,
+      "budget_averaged_shift_pp": 28.755597078284893,
+      "budget_averaged_shift_ci95_pp": [
+        27.27198283520481,
+        30.219745692711427
+      ],
+      "fixed_five_shift_pp": 30.539413805029024,
+      "fixed_five_shift_ci95_pp": [
+        28.956733519428766,
+        32.08873505937759
+      ],
+      "path_switches": 534,
+      "endpoint_switches": 433
+    },
+    "raw_grocery_checked": true,
+    "figure_count": 11
+  },
+  "tasks": 6,
+  "user_task_queries": 10906,
+  "initial_grocery_lists": 7,
+  "figure_files": [
+    "equal.pdf",
+    "flow.pdf",
+    "permissions.pdf",
+    "phase.pdf",
+    "regret.pdf",
+    "units_diagnostics.pdf",
+    "units_intervals.pdf",
+    "units_levels.pdf",
+    "units_realization.pdf",
+    "units_support.pdf",
+    "variables.pdf"
+  ],
+  "scope": "Result-level reproduction with authorized archives. The older unverified fixed-five interval remains unverified. Original author-budget BTBR and TIDE training and full upstream reruns for the five non-grocery tasks are outside the verified scope."
+}
